@@ -1,0 +1,255 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86eec0237b9665a49a3994ddd733c4a4, type: 3}
+  m_Name: ShopDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::ShopDatabase
+  items:
+  - itemId: ball_default
+    displayName: Default Ball
+    category: 0
+    price: 0
+    description: Standard high-energy luminous core with balanced cyan aura.
+    isDefaultUnlocked: 1
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: ball_neon
+    displayName: Neon Ball
+    category: 0
+    price: 50
+    description: Vibrant electric cyan core pulsing with pure neon energy.
+    isDefaultUnlocked: 0
+    ballColor: {r: 0, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.8, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: ball_plasma
+    displayName: Plasma Ball
+    category: 0
+    price: 100
+    description: Hyper-charged plasma orb radiating ionized violet light.
+    isDefaultUnlocked: 0
+    ballColor: {r: 0.7, g: 0.3, b: 1, a: 1}
+    glowColor: {r: 0.9, g: 0.2, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: ball_fire
+    displayName: Fire Ball
+    category: 0
+    price: 200
+    description: Incandescent solar core blazing with fierce amber-gold flame.
+    isDefaultUnlocked: 0
+    ballColor: {r: 1, g: 0.55, b: 0, a: 1}
+    glowColor: {r: 1, g: 0.85, b: 0, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: ball_void
+    displayName: Void Ball
+    category: 0
+    price: 400
+    description: Singularity core forged from dark matter with ultraviolet refraction.
+    isDefaultUnlocked: 0
+    ballColor: {r: 0.12, g: 0.08, b: 0.22, a: 1}
+    glowColor: {r: 0.74, g: 0, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: trail_default
+    displayName: Default Trail
+    category: 1
+    price: 0
+    description: Classic linear trajectory trail in radiant cyber cyan.
+    isDefaultUnlocked: 1
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: trail_spark
+    displayName: Spark Trail
+    category: 1
+    price: 50
+    description: High-voltage streak fading from electric yellow to cyan.
+    isDefaultUnlocked: 0
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 1, g: 0.9, b: 0.1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.94, b: 1, a: 0}
+    trailWidth: 0.32
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: trail_comet
+    displayName: Comet Trail
+    category: 1
+    price: 100
+    description: Blazing thermal exhaust streaming from vivid magenta to solar orange.
+    isDefaultUnlocked: 0
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 1, g: 0, b: 0.4, a: 0.95}
+    trailColorEnd: {r: 1, g: 0.55, b: 0, a: 0}
+    trailWidth: 0.36
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: trail_pulse
+    displayName: Pulse Trail
+    category: 1
+    price: 200
+    description: Resonant particle ribbon shifting through deep violet and indigo.
+    isDefaultUnlocked: 0
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0.74, g: 0, b: 1, a: 0.95}
+    trailColorEnd: {r: 0.2, g: 0, b: 0.5, a: 0}
+    trailWidth: 0.3
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: ui_default
+    displayName: Default UI
+    category: 2
+    price: 0
+    description: Standard dark-synthwave interface with Cyber Cyan telemetry accents.
+    isDefaultUnlocked: 1
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0.1, a: 1}
+    panelBackgroundColor: {r: 0.05, g: 0.16, b: 0.28, a: 1}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: ui_cyber
+    displayName: Cyber UI
+    category: 2
+    price: 100
+    description: High-voltage cyberpunk HUD styling bathed in vivid magenta and violet.
+    isDefaultUnlocked: 0
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 1, g: 0, b: 0.5, a: 1}
+    secondaryAccentColor: {r: 0.6, g: 0.2, b: 1, a: 1}
+    panelBackgroundColor: {r: 0.24, g: 0.04, b: 0.3, a: 1}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: ui_minimal
+    displayName: Minimal UI
+    category: 2
+    price: 200
+    description: Ultra-clean monochrome aesthetic with pure white precision readouts.
+    isDefaultUnlocked: 0
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 1, g: 1, b: 1, a: 1}
+    secondaryAccentColor: {r: 0.7, g: 0.78, b: 0.88, a: 1}
+    panelBackgroundColor: {r: 0.12, g: 0.14, b: 0.17, a: 1}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: music_default
+    displayName: Default Music
+    category: 3
+    price: 0
+    description: Atmospheric minimal sub-bass pulse tailored for precision timing.
+    isDefaultUnlocked: 1
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: default
+    musicClip: {fileID: 0}
+  - itemId: music_arcade
+    displayName: Arcade Music
+    category: 3
+    price: 100
+    description: Energetic 8-bit chiptune groove radiating classic arcade nostalgia.
+    isDefaultUnlocked: 0
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: arcade
+    musicClip: {fileID: 0}
+  - itemId: music_synth
+    displayName: Synth Music
+    category: 3
+    price: 200
+    description: Melodic neon synthwave arpeggio evoking retro futuristic night drives.
+    isDefaultUnlocked: 0
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+    trailWidth: 0.28
+    primaryAccentColor: {r: 0, g: 0.94, b: 1, a: 1}
+    secondaryAccentColor: {r: 1, g: 0.85, b: 0, a: 1}
+    panelBackgroundColor: {r: 0.04, g: 0.05, b: 0.1, a: 0.95}
+    musicTrackId: synth
+    musicClip: {fileID: 0}

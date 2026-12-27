@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e03fc011bdef7941af40e02e4bac5c6, type: 3}
+  m_Name: ProgressionConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ProgressionConfig
+  distanceMultiplier: 4
+  skins:
+  - skinId: default_core
+    skinName: Default Core
+    description: High-energy radiant core with pure cyan resonance.
+    requiredFragments: 0
+    currentFragments: 0
+    isUnlocked: 1
+    isEquipped: 1
+    milestoneDistances: 
+    ballColor: {r: 1, g: 1, b: 1, a: 1}
+    glowColor: {r: 0, g: 0.94, b: 1, a: 1}
+    trailColorStart: {r: 0, g: 1, b: 1, a: 0.95}
+    trailColorEnd: {r: 0, g: 0.4, b: 1, a: 0}
+  - skinId: neon_shadow
+    skinName: Neon Shadow
+    description: Sleek void-black core surrounded by deep violet and indigo spectral
+      emission.
+    requiredFragments: 4
+    currentFragments: 0
+    isUnlocked: 0
+    isEquipped: 0
+    milestoneDistances: 64000000c80000002c01000090010000
+    ballColor: {r: 0.12, g: 0.08, b: 0.22, a: 1}
+    glowColor: {r: 0.74, g: 0, b: 1, a: 1}
+    trailColorStart: {r: 0.74, g: 0, b: 1, a: 0.95}
+    trailColorEnd: {r: 1, g: 0, b: 0.5, a: 0}

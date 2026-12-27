@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba2605f40c298714ca091b4effb2acf1, type: 3}
+  m_Name: DifficultyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultyConfig
+  stages:
+  - stageName: Stage 1 (Warm-up)
+    minScore: 0
+    maxScore: 10
+    pegScale: 1
+    hasMovement: 0
+    moveSpeed: 1.4
+    moveWidth: 1.2
+    isRandomMovement: 0
+    orbitSpeed: 180
+    collisionMargin: 0.3
+  - stageName: Stage 2 (Ramp-up)
+    minScore: 11
+    maxScore: 25
+    pegScale: 0.8
+    hasMovement: 0
+    moveSpeed: 1.4
+    moveWidth: 1.2
+    isRandomMovement: 0
+    orbitSpeed: 210
+    collisionMargin: 0.26
+  - stageName: Stage 3 (Wobble)
+    minScore: 26
+    maxScore: 50
+    pegScale: 0.7
+    hasMovement: 1
+    moveSpeed: 1.4
+    moveWidth: 1.2
+    isRandomMovement: 0
+    orbitSpeed: 240
+    collisionMargin: 0.24
+  - stageName: Stage 4 (Snap Reflex)
+    minScore: 51
+    maxScore: 100
+    pegScale: 0.55
+    hasMovement: 1
+    moveSpeed: 2.4
+    moveWidth: 1.5
+    isRandomMovement: 0
+    orbitSpeed: 280
+    collisionMargin: 0.22
+  - stageName: Stage 5 (Endless Chaos)
+    minScore: 101
+    maxScore: 2147483647
+    pegScale: 0.45
+    hasMovement: 1
+    moveSpeed: 3.2
+    moveWidth: 1.8
+    isRandomMovement: 1
+    orbitSpeed: 320
+    collisionMargin: 0.2
